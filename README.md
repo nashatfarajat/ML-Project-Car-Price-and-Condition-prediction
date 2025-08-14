@@ -1,7 +1,7 @@
 # Used Car Condition and Price Prediction
 
 ## Introduction
-This project focuses on predicting **used car conditions** and **market prices** using real-world data. It aims to help buyers, sellers, and dealers make informed decisions by leveraging machine learning models.
+This project, completed as part of an **Estarta Intern** task, focuses on predicting **used car conditions** and **market prices** using real-world data. It aims to help buyers, sellers, and dealers make informed decisions by leveraging machine learning models.
 
 ## Dataset
 The dataset contains **380,180 records** with **26 attributes** such as `price`, `year`, `manufacturer`, `model`, `odometer`, `condition`, and more. It is real-world data, reflecting actual listings, which makes the predictions practical and relevant.
@@ -43,4 +43,3 @@ The dataset contains **380,180 records** with **26 attributes** such as `price`,
 - Tree-based models (Decision Tree, XGBoost, Random Forest) are effective for predicting car condition and price.
 - The project provides practical insights for the used car market.
 - Feature importance highlights key drivers: car age, odometer, manufacturer, and condition.
-
